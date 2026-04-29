@@ -5,7 +5,7 @@ const app = express();
 const PORT = process.env.PORT || 3001;
 
 // Middleware
-app.use(cors());
+app.use(cors({ origin: "https://veggie-supply-chain.vercel.app" }));
 app.use(express.json());
 
 // In-memory storage (simulates blockchain)
